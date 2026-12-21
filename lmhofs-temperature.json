@@ -1,10 +1,10 @@
 {
   "product": "NOAA LMHOFS surface water temperature",
-  "generated_at_utc": "2026-12-20T23:41:21.063251Z",
-  "valid_time_utc": "2026-12-20T18:00:00Z",
-  "cycle_utc": "2026-12-20 18Z",
-  "source_file": "lmhofs.t18z.20261220.fields.n006.nc",
-  "source_url": "https://opendap.co-ops.nos.noaa.gov/threddsdev/dodsC/NOAA/LMHOFS/MODELS/2026/12/20/lmhofs.t18z.20261220.fields.n006.nc",
+  "generated_at_utc": "2026-12-21T09:08:41.241433Z",
+  "valid_time_utc": "2026-12-21T06:00:00Z",
+  "cycle_utc": "2026-12-21 06Z",
+  "source_file": "lmhofs.t06z.20261221.fields.n006.nc",
+  "source_url": "https://opendap.co-ops.nos.noaa.gov/thredds/dodsC/NOAA/LMHOFS/MODELS/2026/12/21/lmhofs.t06z.20261221.fields.n006.nc",
   "surface_sigma_layer_index": 0,
   "bounds": {
     "west": -88.1,
@@ -12,10 +12,10 @@
     "south": 43.2,
     "north": 45.75
   },
-  "scale_min_f": 33,
+  "scale_min_f": 32,
   "scale_max_f": 47,
-  "actual_min_f": 32.04,
-  "actual_max_f": 47.41,
+  "actual_min_f": 31.99,
+  "actual_max_f": 47.54,
   "crop_node_count": 22163,
   "rendered_triangle_count": 39108,
   "palette": [
